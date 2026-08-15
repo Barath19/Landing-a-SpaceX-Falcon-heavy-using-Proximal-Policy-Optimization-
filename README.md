@@ -1,3 +1,5 @@
+
+
 # Landing-a-SpaceX-Falcon-heavy-using-Proximal-Policy-Optimization
 While rocket landing problems are typically solved through conventional trajectory optimization techniques combined with heuristic control, recent developments in deep learning suggest that neural networks are able to approximate the Bellman equation and control spacecraft optimally in real-time using Reinforcement Learning. This project uses an RL agent to control the landing of a virtual rocket in a custom OpenAI gym environment.
 
@@ -13,3 +15,5 @@ pip install gym box2d-py stable_baselines
 python ppo_RL_train.py (To train the agent)
 
 python ppo_RL_pretrained.py (To run a pretrained agent)
+
+ppo_RL_pretrained.py loads ./model/ppo2_RocketLander_15000000.pkl.
